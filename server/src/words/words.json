@@ -1,0 +1,66 @@
+{
+  "easy": [
+    "cat","dog","sun","moon","tree","house","car","ball","fish","bird",
+    "hat","cup","book","star","shoe","cake","rain","door","boat","lamp",
+    "apple","clock","phone","chair","table","pizza","heart","cloud","smile","flower",
+    "pencil","guitar","banana","cookie","candle","bridge","window","pillow","rocket","camera",
+    "sock","spoon","fork","plate","bowl","bike","bus","train","egg","milk",
+    "bread","cheese","ant","bee","leaf","grass","rock","sand","shell","key",
+    "lock","gate","fence","garden","bucket","shovel","ladder","hammer","nail","paint",
+    "rope","bell","drum","mask","crown","ring","kite","skate","robot","ghost",
+
+    "happy","sad","angry","laugh","cry","hug","kiss","wave","clap","smilebig",
+    "run","jump","walk","sit","stand","sleep","eat","drink","dance","sing",
+    "open","close","push","pull","throw","catch","kick","draw","write","read",
+    "click","type","scroll","tap","swipe","upload","download","print","save","delete",
+    "mouse","screen","keyboard","file","folder","email","chat","app","code","wifi",
+    "battery","plug","charger","cameraon","video","speaker","headphones","mic","search","play",
+    "pause","stop","rewind","forward","zoom","lockscreen","unlock","notification","alarm","timer",
+    "gift","balloon","party","cakecut","fire","water","ice","snow","wind","sunset",
+    "rainbow","umbrella","bag","box","giftwrap","ticket","map","flag","coin","money",
+    "shopping","cart","basket","doorbell","stairs","elevator","mirror","brush","comb","soap",
+    "shampoo","towel","bed","blanket","pajama","shirt","pants","jacket","shoe","sockpair"
+  ],
+
+  "medium": [
+    "elephant","umbrella","dinosaur","airplane","sandwich","computer","football","birthday","treasure","mountain",
+    "painting","fireworks","keyboard","swimming","butterfly","snowflake","telescope","waterfall","campfire","lipstick",
+    "volleyball","hamburger","lightning","surfboard","parachute","backpack","carousel","sunflower","kangaroo","mushroom",
+    "goldfish","popcorn","sailboat","scarecrow","ballerina","trampoline","snowboard","pineapple","fireplace","jellyfish",
+    "microphone","headphones","skateboard","rollercoaster","lighthouse","windshield","motorcycle","helicopter","submarine","tractor",
+    "greenhouse","cuckoo","accordion","harmonica","trombone","saxophone","chandelier","skydiving","snowmobile","paddleboat",
+    "wheelbarrow","flashlight","binoculars","thermometer","stethoscope","typewriter","calculator","paperclip","stapler","clipboard",
+    "toaster","blender","microwave","refrigerator","dishwasher","vacuum","broomstick","clothespin","clothesline","mailbox",
+
+    "excited","nervous","confused","proud","shocked","bored","relaxed","curious","jealous","worried",
+    "runningrace","jumpingrope","climbing","swimmingpool","drivingcar","flyingplane","rowingboat","skiing","surfing","skating",
+    "working","meeting","presentation","teaching","learning","studying","readingbook","writingnotes","drawingpicture","paintingwall",
+    "coding","debugging","testing","deploying","server","database","network","browser","website","login",
+    "logout","password","username","dashboard","settings","profile","uploadfile","downloadfile","cloud","storage",
+    "security","lockicon","bug","error","fix","updateapp","installapp","uninstall","restart","shutdown",
+    "printer","scanner","barcode","qrcode","gps","mapnavigation","location","signal","router","modem",
+    "emailinbox","spam","attachment","calendar","reminder","notificationbell","chatmessage","videocall","conference","webinar",
+    "shoppingmall","checkout","receipt","delivery","package","tracking","warehouse","factory","construction","blueprint",
+    "doctor","nurse","hospital","medicine","injection","ambulance","police","firefighter","rescue","emergency"
+  ],
+
+  "hard": [
+    "photosynthesis","constellation","hieroglyphics","electromagnet","kaleidoscope","marshmallow","quarterback","skyscraper","sleepwalking","cheerleader",
+    "moonwalking","thunderstorm","handshake","blindfold","chameleon","tightrope","boomerang","quicksand","brainfreeze","nightlight",
+    "horseshoe","bubblegum","jackpot","jigsaw","corkscrew","avalanche","whirlpool","shipwreck","roadblock","crossword",
+    "fingertip","sunburn","backstroke","cartwheel","stargazing","toothpaste","icicle","windmill","dreamcatcher","breakdancing",
+    "microscope","chlorophyll","laboratory","architecture","encyclopedia","orchestra","symphony","choreography","acrobatics","gymnastics",
+    "parliament","democracy","revolution","exploration","navigation","locomotive","suspension","barometer","seismograph","observatory",
+    "cathedral","pyramid","sphinx","labyrinth","minotaur","dragonfly","grasshopper","centipede","millipede","tarantula",
+    "porcupine","armadillo","platypus","narwhal","manatee","flamingo","peacock","woodpecker","hummingbird","ostrich",
+
+    "anxiety","depression","nostalgia","euphoria","frustration","embarrassment","determination","motivation","inspiration","loneliness",
+    "teamwork","leadership","negotiation","decisionmaking","problem solving","brainstorming","strategy","planning","execution","analysis",
+    "programming","softwareengineering","datastructure","algorithm","cybersecurity","encryption","authentication","authorization","firewall","hacking",
+    "cloudcomputing","machinelearning","artificialintelligence","neuralnetwork","bigdata","analytics","automation","robotics","iot","blockchain",
+    "debuggingprocess","systemdesign","architecturediagram","microservices","apiintegration","datamigration","loadbalancing","scalability","performance",
+    "continuousintegration","continuousdeployment","versioncontrol","repository","commit","merge","branch","pullrequest","code review","refactoring",
+    "servercrash","databreach","systemfailure","networkoutage","latency","bandwidth","optimization","compression","rendering","simulation",
+    "spaceexploration","deepsea","time travel","paralleluniverse","blackhole","gravity","quantumphysics","relativity","evolution","extinction"
+  ]
+}

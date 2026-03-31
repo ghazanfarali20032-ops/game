@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: drawbattle-server
+    env: node
+    rootDir: server
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: CLIENT_URL
+        value: https://YOUR_NETLIFY_SITE.netlify.app
+      - key: DATABASE_URL
+        sync: false
+

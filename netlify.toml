@@ -1,0 +1,11 @@
+[build]
+  base = "client"
+  command = "npm install && npm run build"
+  publish = ".next"
+
+# Netlify Next.js runtime/plugin will handle the correct publish output.
+# This file mainly tells Netlify to build from the client workspace.
+
+[build.environment]
+  NODE_VERSION = "22"
+

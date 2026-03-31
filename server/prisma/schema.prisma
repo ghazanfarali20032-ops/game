@@ -1,0 +1,92 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum RoomStatus {
+  WAITING
+  IN_GAME
+  FINISHED
+}
+
+enum GameStatus {
+  IN_PROGRESS
+  COMPLETED
+}
+
+model User {
+  id        String   @id @default(cuid())
+  username  String
+  createdAt DateTime @default(now())
+  players   Player[]
+}
+
+model Room {
+  id          String     @id @default(cuid())
+  code        String     @unique @db.VarChar(6)
+  status      RoomStatus @default(WAITING)
+  maxPlayers  Int        @default(8)
+  drawTime    Int        @default(60)
+  totalRounds Int        @default(3)
+  hostId      String
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+  players     Player[]
+  games       Game[]
+}
+
+model Player {
+  id          String   @id @default(cuid())
+  userId      String
+  roomId      String
+  username    String
+  score       Int      @default(0)
+  isHost      Boolean  @default(false)
+  isConnected Boolean  @default(true)
+  joinedAt    DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  room        Room     @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  guesses     Guess[]
+
+  @@unique([roomId, username])
+}
+
+model Game {
+  id           String     @id @default(cuid())
+  roomId       String
+  currentRound Int        @default(1)
+  status       GameStatus @default(IN_PROGRESS)
+  room         Room       @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  turns        Turn[]
+  createdAt    DateTime   @default(now())
+  completedAt  DateTime?
+}
+
+model Turn {
+  id          String   @id @default(cuid())
+  gameId      String
+  drawerId    String
+  word        String
+  roundNumber Int
+  turnNumber  Int
+  startedAt   DateTime @default(now())
+  endedAt     DateTime?
+  game        Game     @relation(fields: [gameId], references: [id], onDelete: Cascade)
+  guesses     Guess[]
+}
+
+model Guess {
+  id        String   @id @default(cuid())
+  turnId    String
+  playerId  String
+  isCorrect Boolean
+  timeMs    Int
+  points    Int      @default(0)
+  createdAt DateTime @default(now())
+  turn      Turn     @relation(fields: [turnId], references: [id], onDelete: Cascade)
+  player    Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+}
